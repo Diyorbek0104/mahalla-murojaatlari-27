@@ -5,7 +5,7 @@ import {
   ShieldCheck, Users, X
 } from "lucide-react";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API = import.meta.env.VITE_API_URL || "";
 const roleNames = { resident: "Fuqaro", staff: "Mahalla xodimi", rais: "Mahalla raisi" };
 const statusNames = { review: "Ko‘rib chiqilmoqda", answered: "Javob berildi", closed: "Yopildi" };
 const statusClass = { review: "status-review", answered: "status-answered", closed: "status-closed" };

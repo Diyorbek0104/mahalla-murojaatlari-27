@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: mahalla-murojaatlari-27
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: mahalla-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: DATABASE_PATH
+        value: /var/data/mahalla.db
+      - key: APP_ENCRYPTION_KEY
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
+      - key: BACKEND_URL
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: BOOTSTRAP_RAIS_EMAIL
+        sync: false
+      - key: BOOTSTRAP_RAIS_PASSWORD
+        generateValue: true
+      - key: SESSION_IDLE_MINUTES
+        value: "30"
+      - key: SESSION_ABSOLUTE_HOURS
+        value: "12"

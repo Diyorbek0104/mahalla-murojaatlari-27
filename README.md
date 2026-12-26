@@ -9,6 +9,20 @@ Mahalla muammolari va takliflarini yuborish hamda ko‘rib chiqishni boshqarish 
 
 ![Mahalla murojaatlari portali demo](docs/demo/mahalla-demo.png)
 
+## Public Render deploy
+
+1. GitHub repository’ni Render akkauntiga ulang.
+2. Render’da **New → Blueprint** ni tanlab, repository’dagi `render.yaml` faylini deploy qiling.
+3. Render sizga beradigan HTTPS URL ni quyidagi o‘zgaruvchilarga kiriting:
+   - `FRONTEND_URL=https://<service>.onrender.com`
+   - `BACKEND_URL=https://<service>.onrender.com`
+   - `GOOGLE_REDIRECT_URI=https://<service>.onrender.com/api/auth/google/callback`
+4. Google Cloud Console’da Web application uchun Authorized JavaScript origin va redirect URI ga yuqoridagi HTTPS manzillarni qo‘shing.
+5. `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `BOOTSTRAP_RAIS_EMAIL` ni Render Environment bo‘limiga kiriting.
+6. Render’da birinchi deploydan keyin backend `/api/health` javobini tekshiring.
+
+SQLite Render diskga yozilishi uchun Render’da persistent disk qo‘shish tavsiya qilinadi; bepul ephemeral disk deploy/holdlashda ma’lumotni saqlamasligi mumkin. `.env`, OAuth secret va rais parolini GitHub’ga yuklamang.
+
 ## Tez ishga tushirish (Windows PowerShell)
 
 Talablar: Python 3.10+, Node.js 20+ va npm.

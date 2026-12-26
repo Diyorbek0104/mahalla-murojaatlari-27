@@ -1,9 +1,16 @@
 import time
 from urllib.parse import parse_qs, urlparse
 
+import pytest
 from fastapi.testclient import TestClient
 
 from app import main
+
+
+@pytest.fixture(autouse=True)
+def isolate_bootstrap_admin(monkeypatch):
+    monkeypatch.delenv("BOOTSTRAP_RAIS_EMAIL", raising=False)
+    monkeypatch.delenv("BOOTSTRAP_RAIS_PASSWORD", raising=False)
 
 
 def _create_user(con, user_id, email, role, mahalla_id=None, password=None):
