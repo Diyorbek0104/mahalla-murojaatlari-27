@@ -5,6 +5,10 @@ Backend: Python / FastAPI / SQLite · Frontend: React / Vite
 
 Mahalla muammolari va takliflarini yuborish hamda ko‘rib chiqishni boshqarish uchun ishga tayyor o‘quv loyihasi. Fuqaro faqat Google orqali, xodim esa parol va TOTP bilan autentifikatsiya qilinadi. Vakolatlar brauzer interfeysida emas, har bir tegishli API endpointida tekshiriladi.
 
+## Demo
+
+![Mahalla murojaatlari portali demo](docs/demo/mahalla-demo.png)
+
 ## Tez ishga tushirish (Windows PowerShell)
 
 Talablar: Python 3.10+, Node.js 20+ va npm.
