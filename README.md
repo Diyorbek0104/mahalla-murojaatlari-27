@@ -9,6 +9,8 @@ Mahalla muammolari va takliflarini yuborish hamda ko‘rib chiqishni boshqarish 
 
 ![Mahalla murojaatlari portali demo](docs/demo/mahalla-demo.png)
 
+[Demo video](docs/demo/mahalla-demo.mp4)
+
 ## Public Render deploy
 
 1. GitHub repository’ni Render akkauntiga ulang.
